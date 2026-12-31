@@ -1,3 +1,4 @@
+import ShareBar from "../ui/ShareBar";
 import { useEffect, useRef } from "react";
 import { useReadStats } from "../../lib/readStats";
 import { motion, useScroll, useSpring } from "framer-motion";
@@ -77,6 +78,7 @@ export default function InformedPost({ slug, draft }) {
               ))}
             </p>
           </div>
+          {!draft && <ShareBar className="mt-6" title={loc(post, lang, "title")} path={`/informed/${post.slug}`} type="article" slug={post.slug} />}
         </motion.header>
 
         <motion.div
@@ -129,6 +131,8 @@ export default function InformedPost({ slug, draft }) {
             </div>
           </div>
         </div>
+
+        {!draft && <ShareBar className="mt-12 lg:ml-[calc(5/12*100%)]" title={loc(post, lang, "title")} path={`/informed/${post.slug}`} type="article" slug={post.slug} />}
 
         {/* Related */}
         {!draft && <section className="mt-24 border-t border-white/10 pt-14">

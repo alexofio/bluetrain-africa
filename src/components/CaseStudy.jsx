@@ -1,3 +1,4 @@
+import ShareBar from "./ui/ShareBar";
 import { useEffect, useRef } from "react";
 import { useReadStats } from "../lib/readStats";
 import { motion } from "framer-motion";
@@ -52,6 +53,7 @@ export default function CaseStudy({ slug, draft }) {
             {c.client && <div><dt className="text-steel">{w.client}</dt><dd className="font-medium text-white">{c.client.name}</dd></div>}
             {period && <div><dt className="text-steel">{w.period}</dt><dd className="font-medium text-white">{period}</dd></div>}
           </dl>
+          {!draft && <ShareBar className="mt-6" title={cloc(c, lang, "title")} path={`/work/${c.slug}`} type="case_study" slug={c.slug} />}
         </motion.header>
 
         <div className="relative mt-12 aspect-[21/9] overflow-hidden rounded-4xl border border-paper/10" data-bt="cover">
@@ -102,6 +104,8 @@ export default function CaseStudy({ slug, draft }) {
             </div>
           </section>
         )}
+
+        {!draft && <ShareBar className="mt-14 lg:ml-[calc(5/12*100%)]" title={cloc(c, lang, "title")} path={`/work/${c.slug}`} type="case_study" slug={c.slug} />}
 
         {!draft && c.relatedInformed?.length > 0 && (
           <section className="mt-20 border-t border-white/10 pt-12">

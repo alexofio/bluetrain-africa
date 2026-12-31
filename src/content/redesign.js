@@ -124,6 +124,7 @@ const en = {
     noCases: "The case study for this partnership is on its way. Ask us about the work in a discovery call.",
     workKicker: "● Work done", cta: "Want results like these for your brand?", allWork: "All case studies", more: (s) => `● More clients${s ? ` in ${s}` : ""}`,
   },
+  share: { label: "Share", on: "Share on", email: "Email", copy: "Copy link", copied: "Link copied" },
   pass: { title: (m) => `Boarding pass · ${m}-min discovery call · Google Meet`, from: "From", you: "You", to: "To", growth: "Growth", with: "With", date: "Date", seat: "Seat", continue: "Continue", confirmed: "Confirmed" },
 };
 
@@ -245,6 +246,7 @@ const sw = {
     noCases: "Maelezo ya kazi hii yanakuja hivi karibuni. Tuulize kuhusu kazi hii kwenye mazungumzo ya awali.",
     workKicker: "● Kazi tuliyofanya", cta: "Unataka matokeo kama haya kwa chapa yako?", allWork: "Visa vyote vya kazi", more: (s) => `● Wateja wengine${s ? ` wa ${s}` : ""}`,
   },
+  share: { label: "Shiriki", on: "Shiriki kupitia", email: "Barua pepe", copy: "Nakili kiungo", copied: "Kiungo kimenakiliwa" },
   pass: { title: (m) => `Tiketi · mazungumzo ya dakika ${m} · Google Meet`, from: "Kutoka", you: "Wewe", to: "Kwenda", growth: "Ukuaji", with: "Na", date: "Tarehe", seat: "Kiti", continue: "Endelea", confirmed: "Imethibitishwa" },
 };
 
